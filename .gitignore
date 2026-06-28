@@ -1,0 +1,12 @@
+node_modules/
+.pnpm-store/
+dist/
+.vite/
+.verify/
+.artifact_verify/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+.env
+*.log
+*.xlsx
